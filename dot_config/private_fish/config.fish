@@ -8,4 +8,10 @@ end
 
 set -x EDITOR nvim
 
+set fish_greeting 
+
 starship init fish | source
+
+
+# Added by Antigravity CLI installer
+set -gx PATH "/Users/ctimm/.local/bin" $PATH
